@@ -1,8 +1,8 @@
 # MacHub Privacy Policy
 
-> No account, no ads, usage statistics are opt-in. Last updated October 17, 2026.
+> No account, no ads, usage statistics are opt-in. Last updated December 4, 2026.
 
-**Last updated:** October 17, 2026
+**Last updated:** December 4, 2026
 
 This policy explains what the MacHub app and the machub.space website do with information. In short: the app has no account and no advertising, and it sends anonymous usage statistics only if you choose to share them.
 
@@ -16,12 +16,12 @@ MacHub saves the following in your Mac’s local preferences (`~/Library/Prefere
 
 - Bookmarked files and folders, tags, and the custom editor or command you attach to them
 - Saved Custom Commands
-- Last-used folders, tool paths, theme, sidebar and usage statistics settings
+- Last-used folders, tool paths, theme, sidebar, Screen Reader voice and usage statistics settings
 - History for Path Checker, Payload Decoder, Data Format and Text Diff (up to 50 entries each)
 
 History entries can contain the full text you pasted, including tokens or other secrets. Delete the preferences to remove everything (see [How do I reset MacHub?](https://machub.space/support/#reset)).
 
-MacHub also writes temporary files, for example the Screenshot OCR capture and images you copy from Base64 Image, to your Mac’s temporary folder. Files you export or save go where you choose.
+MacHub also writes temporary files, for example the Screenshot OCR and Screen Reader captures and images you copy from Base64 Image, to your Mac’s temporary folder. Files you export or save go where you choose.
 
 ## 3. Network requests
 
@@ -40,7 +40,7 @@ Git Setup, Device Logs, AAB to APK, Custom Commands and similar tools run progra
 
 ## 5. Permissions
 
-- **Screen Recording:** to capture the region you select for OCR, only when you start a capture
+- **Screen Recording:** to capture the region you select for Screenshot OCR or Screen Reader, only when you start a capture
 - **Automation (Apple Events):** to open Terminal for commands and as a Finder fallback
 - **Full Disk Access:** optional, only for files macOS protects
 

@@ -54,16 +54,16 @@
 <main id="main">
 
 <div class="container">
-  <div class="page-head"><span class="eyebrow">Legal</span><h1>Privacy Policy</h1><p><strong>Last updated:</strong> October 17, 2026</p></div>
+  <div class="page-head"><span class="eyebrow">Legal</span><h1>Privacy Policy</h1><p><strong>Last updated:</strong> December 4, 2026</p></div>
   <div class="policy">
     <p>This policy explains what the MacHub app and the machub.space website do with information. In short: the app has no account and no advertising, and it sends anonymous usage statistics only if you choose to share them.</p>
     <h2>1. Overview</h2>
     <p>MacHub is a desktop toolbox for macOS. It works with files, folders, text and command-line tools that you choose. The developer does not receive that content.</p>
     <h2>2. Data stored on your Mac</h2>
     <p>MacHub saves the following in your Mac&rsquo;s local preferences (<code>~/Library/Preferences/com.app.machub.plist</code>):</p>
-    <ul><li>Bookmarked files and folders, tags, and the custom editor or command you attach to them</li><li>Saved Custom Commands</li><li>Last-used folders, tool paths, theme, sidebar and usage statistics settings</li><li>History for Path Checker, Payload Decoder, Data Format and Text Diff (up to 50 entries each)</li></ul>
+    <ul><li>Bookmarked files and folders, tags, and the custom editor or command you attach to them</li><li>Saved Custom Commands</li><li>Last-used folders, tool paths, theme, sidebar, Screen Reader voice and usage statistics settings</li><li>History for Path Checker, Payload Decoder, Data Format and Text Diff (up to 50 entries each)</li></ul>
     <p class="note">History entries can contain the full text you pasted, including tokens or other secrets. Delete the preferences to remove everything (see <a href="/support/#reset">How do I reset MacHub?</a>).</p>
-    <p>MacHub also writes temporary files, for example the Screenshot OCR capture and images you copy from Base64 Image, to your Mac&rsquo;s temporary folder. Files you export or save go where you choose.</p>
+    <p>MacHub also writes temporary files, for example the Screenshot OCR and Screen Reader captures and images you copy from Base64 Image, to your Mac&rsquo;s temporary folder. Files you export or save go where you choose.</p>
     <h2>3. Network requests</h2>
     <p>MacHub does not check for updates. The app makes a network request only when you use one of these features or turn on usage statistics:</p>
     <ul><li><strong>Screenshot OCR &rsaquo; Translate:</strong> sends the recognized text and the target language to Google Translate. Text recognition itself runs on your Mac.</li><li><strong>Git Setup &rsaquo; upstream remote:</strong> for github.com repositories, asks the GitHub API (unauthenticated) for the fork&rsquo;s parent repository.</li><li><strong>About &rsaquo; Changelog:</strong> loads the changelog page in an in-app web view.</li><li><strong>Usage statistics (optional):</strong> if you choose Share, sends anonymous usage signals to TelemetryDeck (see section 8).</li></ul>
@@ -71,7 +71,7 @@
     <h2>4. Tools you run</h2>
     <p>Git Setup, Device Logs, AAB to APK, Custom Commands and similar tools run programs such as <code>git</code>, <code>adb</code> and <code>bundletool</code> with your user permissions. Any network access by those programs, or by commands you write, is governed by the programs and services involved. MacHub reads host aliases from <code>~/.ssh/config</code> (not your keys) and checks for <code>~/.android/debug.keystore</code>.</p>
     <h2>5. Permissions</h2>
-    <ul><li><strong>Screen Recording:</strong> to capture the region you select for OCR, only when you start a capture</li><li><strong>Automation (Apple Events):</strong> to open Terminal for commands and as a Finder fallback</li><li><strong>Full Disk Access:</strong> optional, only for files macOS protects</li></ul>
+    <ul><li><strong>Screen Recording:</strong> to capture the region you select for Screenshot OCR or Screen Reader, only when you start a capture</li><li><strong>Automation (Apple Events):</strong> to open Terminal for commands and as a Finder fallback</li><li><strong>Full Disk Access:</strong> optional, only for files macOS protects</li></ul>
     <h2>6. Clipboard</h2>
     <p>MacHub reads the clipboard only when you press a Paste button. It writes to the clipboard when you press a Copy action. It never monitors the clipboard.</p>
     <h2>7. Keystore passwords</h2>
@@ -100,7 +100,7 @@
     <div class="footer-grid">
       <div>
         <a class="brand" href="/"><img src="/assets/images/icon-192.png" width="34" height="34" alt="">MacHub</a>
-        <p>14 developer tools. One Mac app. Local-first, no account. Anonymous usage stats are opt-in.</p>
+        <p>15 developer tools. One Mac app. Local-first, no account. Anonymous usage stats are opt-in.</p>
       </div>
       <div><h4>Product</h4><ul><li><a href="/#tools">Tools</a></li><li><a href="/download/">Download</a></li><li><a href="/changelog/">Changelog</a></li></ul></div>
       <div><h4>Support</h4><ul><li><a href="/support/">Help &amp; FAQ</a></li><li><a href="mailto:machub1193@gmail.com">Email</a></li></ul></div>

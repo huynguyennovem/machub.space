@@ -9,9 +9,9 @@
 
 # MacHub
 
-> MacHub is a free Mac app with 14 developer tools: device logs, APK/AAB/IPA analyzer, AAB to APK converter, payload decoder, diff, OCR, git clone and more. Local-first, no account. Anonymous usage stats are opt-in.
+> MacHub is a free Mac app with 15 developer tools: device logs, APK/AAB/IPA analyzer, AAB to APK converter, payload decoder, diff, OCR, git clone and more. Local-first, no account. Anonymous usage stats are opt-in.
 
-MacHub is a free macOS app (v1.1.0, macOS 12+, Apple Silicon and Intel). Distributed as a DMG from https://machub.space/download/.
+MacHub is a free macOS app (v1.3.0, macOS 12+, Apple Silicon and Intel). Distributed as a DMG from https://machub.space/download/.
 
 ## Tools
 
@@ -38,6 +38,7 @@ MacHub is a free macOS app (v1.1.0, macOS 12+, Apple Silicon and Intel). Distrib
 ### Utilities
 
 - **Screenshot OCR**: Capture any region and read its text with Apple Vision, on your Mac. Optionally translate it into 15 languages.
+- **Screen Reader**: Capture any region and hear its text read aloud in the Mac voice you pick, with the spoken word highlighted. Speech runs on your Mac.
 - **Custom Commands**: Save the shell commands you keep retyping and run them in the background or in Terminal.
 - **Git Setup**: Clone a repo or sync remotes into a folder you already have, through the right SSH account alias.
 
@@ -86,11 +87,11 @@ machub1193@gmail.com
 
 # Download MacHub for Mac
 
-> MacHub v1.1.0 for macOS 12+, Apple Silicon and Intel. Free.
+> MacHub v1.3.0 for macOS 12+, Apple Silicon and Intel. Free.
 
 One DMG for Apple Silicon and Intel Macs. Free.
 
-- **Version:** 1.1.0
+- **Version:** 1.3.0
 - **Requires:** macOS 12 or later
 - **Architecture:** Apple Silicon & Intel
 - **Price:** Free
@@ -121,7 +122,7 @@ MacHub works on its own. Some tools use command-line programs you install separa
 
 ## Permissions you may be asked for
 
-- **Screen Recording:** Screenshot OCR captures a region you select
+- **Screen Recording:** Screenshot OCR and Screen Reader capture a region you select
 - **Automation:** opening Terminal for commands and a Finder fallback for protected files
 - **Full Disk Access (optional):** only if you bookmark files macOS protects
 
@@ -207,6 +208,16 @@ To stop sharing anonymous usage statistics, turn off Settings › Privacy › Sh
 
 > Release notes for MacHub.
 
+## Version 1.3.0 Screen Reader reads your screen aloud
+
+A new Screen Reader tool captures any region of the screen and reads its text aloud in the voice you choose.
+
+- **Capture and listen:** Select a region and MacHub recognizes its text with Apple Vision, then reads it aloud. Turn off automatic reading to edit the text first, or select part of the text to read only that part.
+- **Follow along:** The word being spoken is highlighted, and you can pause, resume or stop at any time.
+- **Voices:** Pick any voice installed on your Mac, searchable by name or language, or leave it on Auto to match the language of the text. Get more voices opens the macOS Spoken Content settings, and new voices show up when you return to MacHub.
+- **Speed, pitch and volume:** Click a step from 0.5× to 2× for speed, fine-tune pitch and volume, and preview the voice. Changes apply while it is reading.
+- **On your Mac:** Text recognition and speech both run on your Mac. Only your voice settings are saved, in local preferences.
+
 ## Version 1.2.0 Git Setup syncs existing folders
 
 The Git Clone tool is now Git Setup and can set up remotes for a folder you already have, without cloning.
@@ -251,9 +262,9 @@ The first public release includes 14 tools in four groups, light and dark themes
 
 # MacHub Privacy Policy
 
-> No account, no ads, usage statistics are opt-in. Last updated October 17, 2026.
+> No account, no ads, usage statistics are opt-in. Last updated December 4, 2026.
 
-**Last updated:** October 17, 2026
+**Last updated:** December 4, 2026
 
 This policy explains what the MacHub app and the machub.space website do with information. In short: the app has no account and no advertising, and it sends anonymous usage statistics only if you choose to share them.
 
@@ -267,12 +278,12 @@ MacHub saves the following in your Mac’s local preferences (`~/Library/Prefere
 
 - Bookmarked files and folders, tags, and the custom editor or command you attach to them
 - Saved Custom Commands
-- Last-used folders, tool paths, theme, sidebar and usage statistics settings
+- Last-used folders, tool paths, theme, sidebar, Screen Reader voice and usage statistics settings
 - History for Path Checker, Payload Decoder, Data Format and Text Diff (up to 50 entries each)
 
 History entries can contain the full text you pasted, including tokens or other secrets. Delete the preferences to remove everything (see [How do I reset MacHub?](https://machub.space/support/#reset)).
 
-MacHub also writes temporary files, for example the Screenshot OCR capture and images you copy from Base64 Image, to your Mac’s temporary folder. Files you export or save go where you choose.
+MacHub also writes temporary files, for example the Screenshot OCR and Screen Reader captures and images you copy from Base64 Image, to your Mac’s temporary folder. Files you export or save go where you choose.
 
 ## 3. Network requests
 
@@ -291,7 +302,7 @@ Git Setup, Device Logs, AAB to APK, Custom Commands and similar tools run progra
 
 ## 5. Permissions
 
-- **Screen Recording:** to capture the region you select for OCR, only when you start a capture
+- **Screen Recording:** to capture the region you select for Screenshot OCR or Screen Reader, only when you start a capture
 - **Automation (Apple Events):** to open Terminal for commands and as a Finder fallback
 - **Full Disk Access:** optional, only for files macOS protects
 

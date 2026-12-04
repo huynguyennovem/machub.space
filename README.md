@@ -1,6 +1,6 @@
 # machub.space
 
-Static landing site for **MacHub**, a macOS app with 14 developer tools. Plain HTML, CSS and JS: no build step, no framework, no analytics. Hosted on GitHub Pages at `machub.space` (see `CNAME`). The DMG is served by a Cloudflare Worker from R2, not from this repo.
+Static landing site for **MacHub**, a macOS app with 15 developer tools. Plain HTML, CSS and JS: no build step, no framework, no analytics. Hosted on GitHub Pages at `machub.space` (see `CNAME`). The DMG is served by a Cloudflare Worker from R2, not from this repo.
 
 ## Preview locally
 

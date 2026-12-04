@@ -1,8 +1,8 @@
 # MacHub
 
-> MacHub is a free Mac app with 14 developer tools: device logs, APK/AAB/IPA analyzer, AAB to APK converter, payload decoder, diff, OCR, git clone and more. Local-first, no account. Anonymous usage stats are opt-in.
+> MacHub is a free Mac app with 15 developer tools: device logs, APK/AAB/IPA analyzer, AAB to APK converter, payload decoder, diff, OCR, git clone and more. Local-first, no account. Anonymous usage stats are opt-in.
 
-MacHub is a free macOS app (v1.1.0, macOS 12+, Apple Silicon and Intel). Distributed as a DMG from https://machub.space/download/.
+MacHub is a free macOS app (v1.3.0, macOS 12+, Apple Silicon and Intel). Distributed as a DMG from https://machub.space/download/.
 
 ## Tools
 
@@ -29,6 +29,7 @@ MacHub is a free macOS app (v1.1.0, macOS 12+, Apple Silicon and Intel). Distrib
 ### Utilities
 
 - **Screenshot OCR**: Capture any region and read its text with Apple Vision, on your Mac. Optionally translate it into 15 languages.
+- **Screen Reader**: Capture any region and hear its text read aloud in the Mac voice you pick, with the spoken word highlighted. Speech runs on your Mac.
 - **Custom Commands**: Save the shell commands you keep retyping and run them in the background or in Terminal.
 - **Git Setup**: Clone a repo or sync remotes into a folder you already have, through the right SSH account alias.
 

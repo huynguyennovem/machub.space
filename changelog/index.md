@@ -2,6 +2,16 @@
 
 > Release notes for MacHub.
 
+## Version 1.3.0 Screen Reader reads your screen aloud
+
+A new Screen Reader tool captures any region of the screen and reads its text aloud in the voice you choose.
+
+- **Capture and listen:** Select a region and MacHub recognizes its text with Apple Vision, then reads it aloud. Turn off automatic reading to edit the text first, or select part of the text to read only that part.
+- **Follow along:** The word being spoken is highlighted, and you can pause, resume or stop at any time.
+- **Voices:** Pick any voice installed on your Mac, searchable by name or language, or leave it on Auto to match the language of the text. Get more voices opens the macOS Spoken Content settings, and new voices show up when you return to MacHub.
+- **Speed, pitch and volume:** Click a step from 0.5× to 2× for speed, fine-tune pitch and volume, and preview the voice. Changes apply while it is reading.
+- **On your Mac:** Text recognition and speech both run on your Mac. Only your voice settings are saved, in local preferences.
+
 ## Version 1.2.0 Git Setup syncs existing folders
 
 The Git Clone tool is now Git Setup and can set up remotes for a folder you already have, without cloning.

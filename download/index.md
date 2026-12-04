@@ -1,10 +1,10 @@
 # Download MacHub for Mac
 
-> MacHub v1.1.0 for macOS 12+, Apple Silicon and Intel. Free.
+> MacHub v1.3.0 for macOS 12+, Apple Silicon and Intel. Free.
 
 One DMG for Apple Silicon and Intel Macs. Free.
 
-- **Version:** 1.1.0
+- **Version:** 1.3.0
 - **Requires:** macOS 12 or later
 - **Architecture:** Apple Silicon & Intel
 - **Price:** Free
@@ -35,7 +35,7 @@ MacHub works on its own. Some tools use command-line programs you install separa
 
 ## Permissions you may be asked for
 
-- **Screen Recording:** Screenshot OCR captures a region you select
+- **Screen Recording:** Screenshot OCR and Screen Reader capture a region you select
 - **Automation:** opening Terminal for commands and a Finder fallback for protected files
 - **Full Disk Access (optional):** only if you bookmark files macOS protects
 
