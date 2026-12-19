@@ -2,6 +2,13 @@
 
 > Release notes for MacHub.
 
+## Version 1.4.0 Git Setup pins a GitHub CLI account
+
+Git Setup can now drop a `.envrc` into the repository so the GitHub CLI keeps using one account in that folder.
+
+- **Pin GitHub CLI account:** A new switch writes `export GH_TOKEN=$(gh auth token --user <account>)` to `.envrc` once the clone or sync finishes and adds `.envrc` to `.gitignore`, so `gh` and tools that read `GH_TOKEN` stop switching to whichever account is active elsewhere.
+- **Pick the account:** Choose from the accounts signed in to the GitHub CLI; MacHub preselects the one matching your SSH alias. Without `gh`, type the username. Works for github.com repositories. When direnv is installed, MacHub runs `direnv allow` for you so the shell loads the file right away.
+
 ## Version 1.3.0 Screen Reader reads your screen aloud
 
 A new Screen Reader tool captures any region of the screen and reads its text aloud in the voice you choose.

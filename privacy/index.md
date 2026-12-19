@@ -1,8 +1,8 @@
 # MacHub Privacy Policy
 
-> No account, no ads, usage statistics are opt-in. Last updated December 4, 2026.
+> No account, no ads, usage statistics are opt-in. Last updated December 15, 2026.
 
-**Last updated:** December 4, 2026
+**Last updated:** December 15, 2026
 
 This policy explains what the MacHub app and the machub.space website do with information. In short: the app has no account and no advertising, and it sends anonymous usage statistics only if you choose to share them.
 
@@ -36,7 +36,7 @@ Those services handle data under their own privacy policies.
 
 ## 4. Tools you run
 
-Git Setup, Device Logs, AAB to APK, Custom Commands and similar tools run programs such as `git`, `adb` and `bundletool` with your user permissions. Any network access by those programs, or by commands you write, is governed by the programs and services involved. MacHub reads host aliases from `~/.ssh/config` (not your keys) and checks for `~/.android/debug.keystore`.
+Git Setup, Device Logs, AAB to APK, Custom Commands and similar tools run programs such as `git`, `adb` and `bundletool` with your user permissions. Any network access by those programs, or by commands you write, is governed by the programs and services involved. MacHub reads host aliases from `~/.ssh/config` (not your keys), lists the accounts signed in to the GitHub CLI with `gh auth status` (account names only, never tokens) when you pin one, and checks for `~/.android/debug.keystore`.
 
 ## 5. Permissions
 

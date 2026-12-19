@@ -8,7 +8,7 @@ MacHub is a free desktop app for macOS 12 or later (Apple Silicon and Intel) dis
 
 - Website: https://machub.space/
 - Platform: macOS 12+ only (no iOS, Android, Windows or Linux build is distributed)
-- Version: 1.3.0
+- Version: 1.4.0
 - Price: free
 - Distribution: DMG download only (not on the Mac App Store, because the app runs outside the App Sandbox)
 - Tracking: no account, no ads; anonymous usage statistics are opt-in (TelemetryDeck)

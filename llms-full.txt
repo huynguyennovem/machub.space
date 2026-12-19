@@ -11,7 +11,7 @@
 
 > MacHub is a free Mac app with 15 developer tools: device logs, APK/AAB/IPA analyzer, AAB to APK converter, payload decoder, diff, OCR, git clone and more. Local-first, no account. Anonymous usage stats are opt-in.
 
-MacHub is a free macOS app (v1.3.0, macOS 12+, Apple Silicon and Intel). Distributed as a DMG from https://machub.space/download/.
+MacHub is a free macOS app (v1.4.0, macOS 12+, Apple Silicon and Intel). Distributed as a DMG from https://machub.space/download/.
 
 ## Tools
 
@@ -87,11 +87,11 @@ machub1193@gmail.com
 
 # Download MacHub for Mac
 
-> MacHub v1.3.0 for macOS 12+, Apple Silicon and Intel. Free.
+> MacHub v1.4.0 for macOS 12+, Apple Silicon and Intel. Free.
 
 One DMG for Apple Silicon and Intel Macs. Free.
 
-- **Version:** 1.3.0
+- **Version:** 1.4.0
 - **Requires:** macOS 12 or later
 - **Architecture:** Apple Silicon & Intel
 - **Price:** Free
@@ -208,6 +208,13 @@ To stop sharing anonymous usage statistics, turn off Settings › Privacy › Sh
 
 > Release notes for MacHub.
 
+## Version 1.4.0 Git Setup pins a GitHub CLI account
+
+Git Setup can now drop a `.envrc` into the repository so the GitHub CLI keeps using one account in that folder.
+
+- **Pin GitHub CLI account:** A new switch writes `export GH_TOKEN=$(gh auth token --user <account>)` to `.envrc` once the clone or sync finishes and adds `.envrc` to `.gitignore`, so `gh` and tools that read `GH_TOKEN` stop switching to whichever account is active elsewhere.
+- **Pick the account:** Choose from the accounts signed in to the GitHub CLI; MacHub preselects the one matching your SSH alias. Without `gh`, type the username. Works for github.com repositories. When direnv is installed, MacHub runs `direnv allow` for you so the shell loads the file right away.
+
 ## Version 1.3.0 Screen Reader reads your screen aloud
 
 A new Screen Reader tool captures any region of the screen and reads its text aloud in the voice you choose.
@@ -262,9 +269,9 @@ The first public release includes 14 tools in four groups, light and dark themes
 
 # MacHub Privacy Policy
 
-> No account, no ads, usage statistics are opt-in. Last updated December 4, 2026.
+> No account, no ads, usage statistics are opt-in. Last updated December 15, 2026.
 
-**Last updated:** December 4, 2026
+**Last updated:** December 15, 2026
 
 This policy explains what the MacHub app and the machub.space website do with information. In short: the app has no account and no advertising, and it sends anonymous usage statistics only if you choose to share them.
 
@@ -298,7 +305,7 @@ Those services handle data under their own privacy policies.
 
 ## 4. Tools you run
 
-Git Setup, Device Logs, AAB to APK, Custom Commands and similar tools run programs such as `git`, `adb` and `bundletool` with your user permissions. Any network access by those programs, or by commands you write, is governed by the programs and services involved. MacHub reads host aliases from `~/.ssh/config` (not your keys) and checks for `~/.android/debug.keystore`.
+Git Setup, Device Logs, AAB to APK, Custom Commands and similar tools run programs such as `git`, `adb` and `bundletool` with your user permissions. Any network access by those programs, or by commands you write, is governed by the programs and services involved. MacHub reads host aliases from `~/.ssh/config` (not your keys), lists the accounts signed in to the GitHub CLI with `gh auth status` (account names only, never tokens) when you pin one, and checks for `~/.android/debug.keystore`.
 
 ## 5. Permissions
 

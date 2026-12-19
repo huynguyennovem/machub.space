@@ -41,7 +41,7 @@
   "description": "MacHub is a free Mac app with 15 developer tools: device logs, APK/AAB/IPA analyzer, AAB to APK converter, payload decoder, diff, OCR, git clone and more. Local-first, no account. Anonymous usage stats are opt-in.",
   "applicationCategory": "DeveloperApplication",
   "operatingSystem": "macOS 12+",
-  "softwareVersion": "1.3.0",
+  "softwareVersion": "1.4.0",
   "downloadUrl": "https://machub.space/download/",
   "offers": {
     "@type": "Offer",
@@ -95,7 +95,7 @@
 <section class="hero">
   <div class="container hero-grid">
     <div>
-      <div class="hero-brand"><img src="/assets/images/app-icon-512.png" width="60" height="60" alt="MacHub app icon" fetchpriority="high"><span class="pill"><b>v1.3.0</b> for macOS</span></div>
+      <div class="hero-brand"><img src="/assets/images/app-icon-512.png" width="60" height="60" alt="MacHub app icon" fetchpriority="high"><span class="pill"><b>v1.4.0</b> for macOS</span></div>
       <h1>15 developer tools. <span class="grad">One Mac app.</span></h1>
       <p class="hero-sub">Device logs, APK and AAB analysis, payload decoding, diffs, OCR and git in one fast desktop toolbox for mobile and web developers. Local-first, no account. Anonymous usage stats are opt-in.</p>
       <div class="cta-row"><a class="btn btn-primary btn-lg link-macos-dmg" href="/download/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 11l5 5 5-5M5 21h14"/></svg><span data-label>Download for Mac (.dmg)</span></a><a class="btn btn-lg" href="#tools">Explore the tools</a></div>
@@ -232,7 +232,7 @@
         <span class="eyebrow">Multiple git accounts</span>
         <h2>Clone with the right account, every time</h2>
         <p>Paste any GitHub or GitLab URL. MacHub matches it to the <code>Host</code> aliases in your <code>~/.ssh/config</code> and clones through the one you pick, so <code>origin</code> already uses the correct key.</p>
-        <ul class="ticks"><li>Preview the exact commands before running them</li><li>Optional <code>web</code> and <code>upstream</code> remotes, with fork parents detected on GitHub</li></ul>
+        <ul class="ticks"><li>Preview the exact commands before running them</li><li>Optional <code>web</code> and <code>upstream</code> remotes, with fork parents detected on GitHub</li><li>Pin one GitHub CLI account per repo with a generated, git-ignored <code>.envrc</code></li></ul>
       </div>
       <div class="panel clone" aria-hidden="true">
         <div class="panel-title">Git Setup<span>~/.ssh/config</span></div>
@@ -287,11 +287,11 @@
   <div class="container">
     <div class="section-head reveal"><span class="eyebrow">Changelog</span><h2>What&rsquo;s new in MacHub</h2></div>
     <div class="cards-2">
+      <article class="card reveal"><h3>Version 1.4.0 <time>Git Setup pins a GitHub CLI account</time></h3>
+        <p>A new switch writes a git-ignored <code>.envrc</code> that keeps the GitHub CLI on the account you pick, so <code>gh</code> never flips to another login in that repository.</p>
+      </article>
       <article class="card reveal"><h3>Version 1.3.0 <time>Screen Reader reads your screen aloud</time></h3>
         <ul><li><strong>Screen Reader:</strong> Capture any region and hear its text read aloud, with the spoken word highlighted.</li><li><strong>Voices and speed:</strong> Pick any Mac voice or let Auto match the text&rsquo;s language, then click a speed step from 0.5&times; to 2&times;.</li></ul>
-      </article>
-      <article class="card reveal"><h3>Version 1.2.0 <time>Git Setup syncs existing folders</time></h3>
-        <p>Git Clone is now Git Setup and can point a folder you already have at the repository&rsquo;s remotes, without cloning.</p>
       </article>
     </div>
     <p class="reveal" style="margin-top:1.4rem"><a href="/changelog/">Read the full changelog &rarr;</a></p>
@@ -316,7 +316,7 @@
   <div class="container">
     <div class="cta reveal">
       <h2>Get MacHub for your Mac</h2>
-      <p>Free. Version 1.3.0. macOS 12 or later on Apple Silicon and Intel.</p>
+      <p>Free. Version 1.4.0. macOS 12 or later on Apple Silicon and Intel.</p>
       <div class="cta-row"><a class="btn btn-primary btn-lg link-macos-dmg" href="/download/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 11l5 5 5-5M5 21h14"/></svg><span data-label>Download for Mac (.dmg)</span></a></div>
     </div>
   </div>

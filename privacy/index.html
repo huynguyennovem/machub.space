@@ -54,7 +54,7 @@
 <main id="main">
 
 <div class="container">
-  <div class="page-head"><span class="eyebrow">Legal</span><h1>Privacy Policy</h1><p><strong>Last updated:</strong> December 4, 2026</p></div>
+  <div class="page-head"><span class="eyebrow">Legal</span><h1>Privacy Policy</h1><p><strong>Last updated:</strong> December 15, 2026</p></div>
   <div class="policy">
     <p>This policy explains what the MacHub app and the machub.space website do with information. In short: the app has no account and no advertising, and it sends anonymous usage statistics only if you choose to share them.</p>
     <h2>1. Overview</h2>
@@ -69,7 +69,7 @@
     <ul><li><strong>Screenshot OCR &rsaquo; Translate:</strong> sends the recognized text and the target language to Google Translate. Text recognition itself runs on your Mac.</li><li><strong>Git Setup &rsaquo; upstream remote:</strong> for github.com repositories, asks the GitHub API (unauthenticated) for the fork&rsquo;s parent repository.</li><li><strong>About &rsaquo; Changelog:</strong> loads the changelog page in an in-app web view.</li><li><strong>Usage statistics (optional):</strong> if you choose Share, sends anonymous usage signals to TelemetryDeck (see section 8).</li></ul>
     <p>Those services handle data under their own privacy policies.</p>
     <h2>4. Tools you run</h2>
-    <p>Git Setup, Device Logs, AAB to APK, Custom Commands and similar tools run programs such as <code>git</code>, <code>adb</code> and <code>bundletool</code> with your user permissions. Any network access by those programs, or by commands you write, is governed by the programs and services involved. MacHub reads host aliases from <code>~/.ssh/config</code> (not your keys) and checks for <code>~/.android/debug.keystore</code>.</p>
+    <p>Git Setup, Device Logs, AAB to APK, Custom Commands and similar tools run programs such as <code>git</code>, <code>adb</code> and <code>bundletool</code> with your user permissions. Any network access by those programs, or by commands you write, is governed by the programs and services involved. MacHub reads host aliases from <code>~/.ssh/config</code> (not your keys), lists the accounts signed in to the GitHub CLI with <code>gh auth status</code> (account names only, never tokens) when you pin one, and checks for <code>~/.android/debug.keystore</code>.</p>
     <h2>5. Permissions</h2>
     <ul><li><strong>Screen Recording:</strong> to capture the region you select for Screenshot OCR or Screen Reader, only when you start a capture</li><li><strong>Automation (Apple Events):</strong> to open Terminal for commands and as a Finder fallback</li><li><strong>Full Disk Access:</strong> optional, only for files macOS protects</li></ul>
     <h2>6. Clipboard</h2>
